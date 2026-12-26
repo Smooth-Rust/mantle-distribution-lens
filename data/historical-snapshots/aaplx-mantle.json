@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-26T18:55:18.706Z",
+  "generatedAt": "2026-12-26T22:41:32.690Z",
   "asset": {
     "id": "aaplx-mantle",
     "name": "Apple xStock",
@@ -14,8 +14,8 @@
     "contractCreatedAt": "2025-11-28T12:52:58.000Z",
     "firstTransferBlock": 88224031,
     "lastTransferBlock": 105029328,
-    "lastIndexedBlock": 105090500,
-    "lastIndexedAt": "2026-12-26T18:55:12.000Z"
+    "lastIndexedBlock": 105097287,
+    "lastIndexedAt": "2026-12-26T22:41:26.000Z"
   },
   "stats": {
     "transferCount": 3706,
@@ -104,7 +104,7 @@
     "lastTransferBlock": 105029328
   },
   "market": {
-    "capturedAt": "2026-12-26T18:55:18.757Z",
+    "capturedAt": "2026-12-26T22:41:32.796Z",
     "pairs": []
   },
   "sources": {

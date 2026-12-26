@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-26T18:55:22.673Z",
+  "generatedAt": "2026-12-26T22:41:35.829Z",
   "asset": {
     "id": "nvdax-mantle",
     "name": "NVIDIA xStock",
@@ -14,8 +14,8 @@
     "contractCreatedAt": "2025-11-28T12:56:28.000Z",
     "firstTransferBlock": 88224031,
     "lastTransferBlock": 105027258,
-    "lastIndexedBlock": 105090500,
-    "lastIndexedAt": "2026-12-26T18:55:12.000Z"
+    "lastIndexedBlock": 105097288,
+    "lastIndexedAt": "2026-12-26T22:41:28.000Z"
   },
   "stats": {
     "transferCount": 2879,
@@ -755,7 +755,7 @@
     "lastTransferBlock": 105027258
   },
   "market": {
-    "capturedAt": "2026-12-26T18:55:22.715Z",
+    "capturedAt": "2026-12-26T22:41:35.992Z",
     "pairs": []
   },
   "sources": {

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-26T18:55:30.388Z",
+  "generatedAt": "2026-12-26T22:41:45.195Z",
   "asset": {
     "id": "bspx-mantle",
     "name": "Bending Spoons xStock",
@@ -14,8 +14,8 @@
     "contractCreatedAt": "2026-06-29T10:00:02.000Z",
     "firstTransferBlock": 97307407,
     "lastTransferBlock": 104989564,
-    "lastIndexedBlock": 105090507,
-    "lastIndexedAt": "2026-12-26T18:55:26.000Z"
+    "lastIndexedBlock": 105097295,
+    "lastIndexedAt": "2026-12-26T22:41:42.000Z"
   },
   "stats": {
     "transferCount": 187,
@@ -49,7 +49,7 @@
     "lastTransferBlock": 104989564
   },
   "market": {
-    "capturedAt": "2026-12-26T18:55:30.426Z",
+    "capturedAt": "2026-12-26T22:41:45.429Z",
     "pairs": []
   },
   "sources": {

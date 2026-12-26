@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-26T18:56:16.228Z",
+  "generatedAt": "2026-12-26T22:42:38.849Z",
   "platform": "Fluxion",
   "network": {
     "name": "Mantle",
@@ -21,14 +21,14 @@
       "fee": 3000,
       "url": "https://fluxion.network/pool/0x2cc6a607f3445d826b9e29f507b3a2e3b9dae106",
       "status": "verified_onchain",
-      "verifiedAt": "2026-12-26T18:55:53.348Z",
+      "verifiedAt": "2026-12-26T22:42:20.065Z",
       "verification": {
         "factory": "0xf883162ed9c7e8ef604214c964c678e40c9b737c",
         "quoteToken": "0x09bc4e0d864854c6afb6eb9a9cdf58ac190d0df9",
         "method": "Fluxion Factory getPool + pool token checks + ERC-4626 asset() + onchain balances and slot0.",
         "lastObserved": {
           "poolTvlUsd": 117760.92397536867,
-          "poolTvlCapturedAt": "2026-12-26T18:55:53.348Z",
+          "poolTvlCapturedAt": "2026-12-26T22:42:20.065Z",
           "token0": "0x09bc4e0d864854c6afb6eb9a9cdf58ac190d0df9",
           "token1": "0x5aa7649fdbda47de64a07ac81d64b682af9c0724",
           "token0Amount": 59434.574772,
@@ -99,21 +99,21 @@
       "fee": 3000,
       "url": "https://fluxion.network/pool/0x43cf441f5949d52faa105060239543492193c87e",
       "status": "verified_onchain",
-      "verifiedAt": "2026-12-26T18:55:58.624Z",
+      "verifiedAt": "2026-12-26T22:42:24.873Z",
       "verification": {
         "factory": "0xf883162ed9c7e8ef604214c964c678e40c9b737c",
         "quoteToken": "0x09bc4e0d864854c6afb6eb9a9cdf58ac190d0df9",
         "method": "Fluxion Factory getPool + pool token checks + ERC-4626 asset() + onchain balances and slot0.",
         "lastObserved": {
-          "poolTvlUsd": 71658.53327802323,
-          "poolTvlCapturedAt": "2026-12-26T18:55:58.624Z",
+          "poolTvlUsd": 71637.28703501313,
+          "poolTvlCapturedAt": "2026-12-26T22:42:24.873Z",
           "token0": "0x09bc4e0d864854c6afb6eb9a9cdf58ac190d0df9",
           "token1": "0xa90872aca656ebe47bdebf3b19ec9dd9c5adc7f8",
-          "token0Amount": 36055.152246,
-          "token1Amount": 740.9619659855878,
-          "stableAmount": 36055.152246,
-          "wrapperAmount": 740.9619659855878,
-          "priceUsdPerWrapper": 48.050214000749044
+          "token0Amount": 36044.616062,
+          "token1Amount": 741.1819659855878,
+          "stableAmount": 36044.616062,
+          "wrapperAmount": 741.1819659855878,
+          "priceUsdPerWrapper": 48.02150161017979
         }
       }
     },
@@ -127,14 +127,14 @@
       "fee": 3000,
       "url": "https://fluxion.network/pool/0x66960ed892daf022c5f282c5316c38cb6f0c1333",
       "status": "verified_onchain",
-      "verifiedAt": "2026-12-26T18:56:04.103Z",
+      "verifiedAt": "2026-12-26T22:42:28.111Z",
       "verification": {
         "factory": "0xf883162ed9c7e8ef604214c964c678e40c9b737c",
         "quoteToken": "0x09bc4e0d864854c6afb6eb9a9cdf58ac190d0df9",
         "method": "Fluxion Factory getPool + pool token checks + ERC-4626 asset() + onchain balances and slot0.",
         "lastObserved": {
           "poolTvlUsd": 101094.90794127547,
-          "poolTvlCapturedAt": "2026-12-26T18:56:04.103Z",
+          "poolTvlCapturedAt": "2026-12-26T22:42:28.111Z",
           "token0": "0x09bc4e0d864854c6afb6eb9a9cdf58ac190d0df9",
           "token1": "0x1630f08370917e79df0b7572395a5e907508bbbc",
           "token0Amount": 50977.345693,
@@ -155,14 +155,14 @@
       "fee": 3000,
       "url": "https://fluxion.network/pool/0x4e23bb828e51cbc03c81d76c844228cc75f6a287",
       "status": "verified_onchain",
-      "verifiedAt": "2026-12-26T18:56:01.982Z",
+      "verifiedAt": "2026-12-26T22:42:28.786Z",
       "verification": {
         "factory": "0xf883162ed9c7e8ef604214c964c678e40c9b737c",
         "quoteToken": "0x09bc4e0d864854c6afb6eb9a9cdf58ac190d0df9",
         "method": "Fluxion Factory getPool + pool token checks + ERC-4626 asset() + onchain balances and slot0.",
         "lastObserved": {
           "poolTvlUsd": 104483.80020294775,
-          "poolTvlCapturedAt": "2026-12-26T18:56:01.982Z",
+          "poolTvlCapturedAt": "2026-12-26T22:42:28.786Z",
           "token0": "0x09bc4e0d864854c6afb6eb9a9cdf58ac190d0df9",
           "token1": "0x953707d7a1cb30cc5c636bda8eaebe410341eb14",
           "token0Amount": 52508.136642,
@@ -208,14 +208,14 @@
       "fee": 3000,
       "url": "https://fluxion.network/pool/0x782bd3895a6ac561d0df11b02dd6f9e023f3a497",
       "status": "verified_onchain",
-      "verifiedAt": "2026-12-26T18:56:10.099Z",
+      "verifiedAt": "2026-12-26T22:42:34.708Z",
       "verification": {
         "factory": "0xf883162ed9c7e8ef604214c964c678e40c9b737c",
         "quoteToken": "0x09bc4e0d864854c6afb6eb9a9cdf58ac190d0df9",
         "method": "Fluxion Factory getPool + pool token checks + ERC-4626 asset() + onchain balances and slot0.",
         "lastObserved": {
           "poolTvlUsd": 114729.25828513147,
-          "poolTvlCapturedAt": "2026-12-26T18:56:10.099Z",
+          "poolTvlCapturedAt": "2026-12-26T22:42:34.709Z",
           "token0": "0x09bc4e0d864854c6afb6eb9a9cdf58ac190d0df9",
           "token1": "0x4e41a262caa93c6575d336e0a4eb79f3c67caa06",
           "token0Amount": 58128.133216,
@@ -236,21 +236,21 @@
       "fee": 3000,
       "url": "https://fluxion.network/pool/0x0e1f84a9e388071e20df101b36c14c817bf81953",
       "status": "verified_onchain",
-      "verifiedAt": "2026-12-26T18:56:10.223Z",
+      "verifiedAt": "2026-12-26T22:42:34.185Z",
       "verification": {
         "factory": "0xf883162ed9c7e8ef604214c964c678e40c9b737c",
         "quoteToken": "0x09bc4e0d864854c6afb6eb9a9cdf58ac190d0df9",
         "method": "Fluxion Factory getPool + pool token checks + ERC-4626 asset() + onchain balances and slot0.",
         "lastObserved": {
-          "poolTvlUsd": 71880.59007853118,
-          "poolTvlCapturedAt": "2026-12-26T18:56:10.223Z",
+          "poolTvlUsd": 71685.69254658255,
+          "poolTvlCapturedAt": "2026-12-26T22:42:34.185Z",
           "token0": "0x09bc4e0d864854c6afb6eb9a9cdf58ac190d0df9",
           "token1": "0x266e5923f6118f8b340ca5a23ae7f71897361476",
-          "token0Amount": 36331.55327,
-          "token1Amount": 539.1053607013072,
-          "stableAmount": 36331.55327,
-          "wrapperAmount": 539.1053607013072,
-          "priceUsdPerWrapper": 65.94079636360215
+          "token0Amount": 36235.487184,
+          "token1Amount": 540.5706207013072,
+          "stableAmount": 36235.487184,
+          "wrapperAmount": 540.5706207013072,
+          "priceUsdPerWrapper": 65.57923054825172
         }
       }
     },
@@ -264,21 +264,21 @@
       "fee": 3000,
       "url": "https://fluxion.network/pool/0xa875ac23d106394d1baaae5bc42b951268bc04e2",
       "status": "verified_onchain",
-      "verifiedAt": "2026-12-26T18:56:16.220Z",
+      "verifiedAt": "2026-12-26T22:42:38.841Z",
       "verification": {
         "factory": "0xf883162ed9c7e8ef604214c964c678e40c9b737c",
         "quoteToken": "0x09bc4e0d864854c6afb6eb9a9cdf58ac190d0df9",
         "method": "Fluxion Factory getPool + pool token checks + ERC-4626 asset() + onchain balances and slot0.",
         "lastObserved": {
-          "poolTvlUsd": 90668.49619561217,
-          "poolTvlCapturedAt": "2026-12-26T18:56:16.220Z",
+          "poolTvlUsd": 90842.3502138389,
+          "poolTvlCapturedAt": "2026-12-26T22:42:38.841Z",
           "token0": "0x09bc4e0d864854c6afb6eb9a9cdf58ac190d0df9",
           "token1": "0x93e62845c1dd5822ebc807ab71a5fb750decd15a",
-          "token0Amount": 45694.534251,
-          "token1Amount": 319.56686023543904,
-          "stableAmount": 45694.534251,
-          "wrapperAmount": 319.56686023543904,
-          "priceUsdPerWrapper": 140.7341234052801
+          "token0Amount": 45781.420947,
+          "token1Amount": 318.9525161736,
+          "stableAmount": 45781.420947,
+          "wrapperAmount": 318.9525161736,
+          "priceUsdPerWrapper": 141.2778610666707
         }
       }
     },
