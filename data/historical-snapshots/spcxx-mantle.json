@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-26T22:42:14.040Z",
+  "generatedAt": "2026-12-27T01:58:19.839Z",
   "asset": {
     "id": "spcxx-mantle",
     "name": "Tokenized SpaceX",
@@ -14,8 +14,8 @@
     "contractCreatedAt": "2026-06-01T14:01:52.000Z",
     "firstTransferBlock": 96524963,
     "lastTransferBlock": 104956025,
-    "lastIndexedBlock": 105097305,
-    "lastIndexedAt": "2026-12-26T22:42:02.000Z"
+    "lastIndexedBlock": 105103190,
+    "lastIndexedAt": "2026-12-27T01:58:12.000Z"
   },
   "stats": {
     "transferCount": 6736,
@@ -128,7 +128,7 @@
     "lastTransferBlock": 104956025
   },
   "market": {
-    "capturedAt": "2026-12-26T22:42:14.178Z",
+    "capturedAt": "2026-12-27T01:58:19.965Z",
     "pairs": []
   },
   "sources": {

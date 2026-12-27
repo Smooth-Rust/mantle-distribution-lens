@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-26T22:41:56.354Z",
+  "generatedAt": "2026-12-27T01:58:01.436Z",
   "asset": {
     "id": "crclx-mantle",
     "name": "Circle xStock",
@@ -14,8 +14,8 @@
     "contractCreatedAt": "2025-11-28T13:57:52.000Z",
     "firstTransferBlock": 88224031,
     "lastTransferBlock": 105041491,
-    "lastIndexedBlock": 105097292,
-    "lastIndexedAt": "2026-12-26T22:41:36.000Z"
+    "lastIndexedBlock": 105103179,
+    "lastIndexedAt": "2026-12-27T01:57:50.000Z"
   },
   "stats": {
     "transferCount": 4646,
@@ -851,7 +851,7 @@
     "lastTransferBlock": 105041491
   },
   "market": {
-    "capturedAt": "2026-12-26T22:41:56.464Z",
+    "capturedAt": "2026-12-27T01:58:01.577Z",
     "pairs": []
   },
   "sources": {

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-26T22:41:29.053Z",
+  "generatedAt": "2026-12-27T01:57:34.878Z",
   "asset": {
     "id": "qqqx-mantle",
     "name": "Nasdaq xStock",
@@ -14,8 +14,8 @@
     "contractCreatedAt": "2025-11-28T14:01:10.000Z",
     "firstTransferBlock": 88224031,
     "lastTransferBlock": 104600646,
-    "lastIndexedBlock": 105097281,
-    "lastIndexedAt": "2026-12-26T22:41:14.000Z"
+    "lastIndexedBlock": 105103164,
+    "lastIndexedAt": "2026-12-27T01:57:20.000Z"
   },
   "stats": {
     "transferCount": 744,
@@ -79,7 +79,7 @@
     "lastTransferBlock": 104600646
   },
   "market": {
-    "capturedAt": "2026-12-26T22:41:29.155Z",
+    "capturedAt": "2026-12-27T01:57:34.983Z",
     "pairs": []
   },
   "sources": {
