@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-27T08:37:50.444Z",
+  "generatedAt": "2026-12-27T15:37:50.984Z",
   "asset": {
     "id": "tslax-mantle",
     "name": "Tesla xStock",
@@ -14,8 +14,8 @@
     "contractCreatedAt": "2025-11-28T13:01:18.000Z",
     "firstTransferBlock": 88224031,
     "lastTransferBlock": 104907856,
-    "lastIndexedBlock": 105115174,
-    "lastIndexedAt": "2026-12-27T08:37:40.000Z"
+    "lastIndexedBlock": 105127775,
+    "lastIndexedAt": "2026-12-27T15:37:42.000Z"
   },
   "stats": {
     "transferCount": 2504,
@@ -821,7 +821,7 @@
     "lastTransferBlock": 104907856
   },
   "market": {
-    "capturedAt": "2026-12-27T08:37:50.475Z",
+    "capturedAt": "2026-12-27T15:37:51.025Z",
     "pairs": []
   },
   "sources": {

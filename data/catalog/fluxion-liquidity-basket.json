@@ -29,7 +29,7 @@
       "pool": "0x373f7a2b95f28f38500eb70652e12038cca3bab8",
       "observedTvlUsd": 152020,
       "observedVolumeH24Usd": 134.99,
-      "lastCheckedAt": "2026-12-27T08:39:04.749Z",
+      "lastCheckedAt": "2026-12-27T15:39:14.282Z",
       "verification": {
         "lastResult": "pass",
         "lastObserved": {
@@ -42,7 +42,7 @@
           "underlying": "0x90a2a4c76b5d8c0bc892a69ea28aa775a8f2dd48",
           "factoryPool": "0x373f7a2b95f28f38500eb70652e12038cca3bab8",
           "poolTvlUsd": 107269.6264783348,
-          "poolTvlCapturedAt": "2026-12-27T08:39:07.692Z",
+          "poolTvlCapturedAt": "2026-12-27T15:39:17.973Z",
           "poolReserves": {
             "token0Amount": 54380.715678,
             "token1Amount": 71.24158341297671,
@@ -53,7 +53,7 @@
           },
           "quoteSimulation": {
             "method": "Fluxion QuoterV2 quoteExactInputSingle; eth_call only, no trade is executed.",
-            "capturedAt": "2026-12-27T08:39:07.692Z",
+            "capturedAt": "2026-12-27T15:39:17.973Z",
             "quoteToken": "0x09bc4e0d864854c6afb6eb9a9cdf58ac190d0df9",
             "quoteTokenSymbol": "USDC",
             "wrapperDecimals": 18,
@@ -75,7 +75,7 @@
           }
         }
       },
-      "lastAttemptAt": "2026-12-27T08:39:04.749Z"
+      "lastAttemptAt": "2026-12-27T15:39:14.282Z"
     },
     {
       "rank": 2,
@@ -86,7 +86,7 @@
       "pool": "0x4e23bb828e51cbc03c81d76c844228cc75f6a287",
       "observedTvlUsd": 121770,
       "observedVolumeH24Usd": 506.63,
-      "lastCheckedAt": "2026-12-27T08:39:07.693Z",
+      "lastCheckedAt": "2026-12-27T15:39:17.973Z",
       "verification": {
         "lastResult": "pass",
         "lastObserved": {
@@ -98,41 +98,41 @@
           "slot0Available": true,
           "underlying": "0xe1385fdd5ffb10081cd52c56584f25efa9084015",
           "factoryPool": "0x4e23bb828e51cbc03c81d76c844228cc75f6a287",
-          "poolTvlUsd": 104722.34859270137,
-          "poolTvlCapturedAt": "2026-12-27T08:39:10.330Z",
+          "poolTvlUsd": 104878.06456980367,
+          "poolTvlCapturedAt": "2026-12-27T15:39:20.904Z",
           "poolReserves": {
-            "token0Amount": 52627.357137,
-            "token1Amount": 681.0903258939456,
-            "stableAmount": 52627.357137,
-            "wrapperAmount": 681.0903258939456,
-            "priceUsdPerWrapper": 76.48763970817758,
+            "token0Amount": 52705.179784,
+            "token1Amount": 680.0774358939456,
+            "stableAmount": 52705.179784,
+            "wrapperAmount": 680.0774358939456,
+            "priceUsdPerWrapper": 76.71609442125316,
             "method": "ERC-20 balances held by the Fluxion V3 pool, valued using the pool slot0 price."
           },
           "quoteSimulation": {
             "method": "Fluxion QuoterV2 quoteExactInputSingle; eth_call only, no trade is executed.",
-            "capturedAt": "2026-12-27T08:39:10.330Z",
+            "capturedAt": "2026-12-27T15:39:20.904Z",
             "quoteToken": "0x09bc4e0d864854c6afb6eb9a9cdf58ac190d0df9",
             "quoteTokenSymbol": "USDC",
             "wrapperDecimals": 18,
             "buy100Usd": {
               "amountInUsdc": 100,
-              "amountOutRaw": "1300983865563552766",
+              "amountOutRaw": "1297113333396202042",
               "initializedTicksCrossed": 0,
-              "wrapperOut": 1.3009838655635528,
-              "impliedUsdPerWrapper": 76.86490405219789
+              "wrapperOut": 1.297113333396202,
+              "impliedUsdPerWrapper": 77.0942657247785
             },
             "buy1000Usd": {
               "amountInUsdc": 1000,
-              "amountOutRaw": "12789538732740311590",
+              "amountOutRaw": "12751809958513790903",
               "initializedTicksCrossed": 0,
-              "wrapperOut": 12.789538732740311,
-              "impliedUsdPerWrapper": 78.18890273501975
+              "wrapperOut": 12.75180995851379,
+              "impliedUsdPerWrapper": 78.42024020537936
             },
-            "largerTradePriceImpactPercent": 1.7225009243786449
+            "largerTradePriceImpactPercent": 1.719939178530483
           }
         }
       },
-      "lastAttemptAt": "2026-12-27T08:39:07.693Z"
+      "lastAttemptAt": "2026-12-27T15:39:17.973Z"
     },
     {
       "rank": 3,
@@ -143,8 +143,8 @@
       "pool": "0x505258001e834251634029742fc73b5cab4fd67d",
       "observedTvlUsd": 111720,
       "observedVolumeH24Usd": 25.04,
-      "lastCheckedAt": "2026-12-27T08:39:10.330Z",
-      "lastAttemptAt": "2026-12-27T08:39:10.330Z",
+      "lastCheckedAt": "2026-12-27T15:39:20.904Z",
+      "lastAttemptAt": "2026-12-27T15:39:20.904Z",
       "verification": {
         "lastResult": "pass",
         "lastObserved": {
@@ -157,7 +157,7 @@
           "underlying": "0xa753a7395cae905cd615da0b82a53e0560f250af",
           "factoryPool": "0x505258001e834251634029742fc73b5cab4fd67d",
           "poolTvlUsd": 107737.3922717158,
-          "poolTvlCapturedAt": "2026-12-27T08:39:13.443Z",
+          "poolTvlCapturedAt": "2026-12-27T15:39:24.121Z",
           "poolReserves": {
             "token0Amount": 54587.072474,
             "token1Amount": 77.80963620419263,
@@ -168,7 +168,7 @@
           },
           "quoteSimulation": {
             "method": "Fluxion QuoterV2 quoteExactInputSingle; eth_call only, no trade is executed.",
-            "capturedAt": "2026-12-27T08:39:13.443Z",
+            "capturedAt": "2026-12-27T15:39:24.121Z",
             "quoteToken": "0x09bc4e0d864854c6afb6eb9a9cdf58ac190d0df9",
             "quoteTokenSymbol": "USDC",
             "wrapperDecimals": 18,
@@ -200,7 +200,7 @@
       "pool": "0x66960ed892daf022c5f282c5316c38cb6f0c1333",
       "observedTvlUsd": 110070,
       "observedVolumeH24Usd": 69.73,
-      "lastCheckedAt": "2026-12-27T08:39:13.443Z",
+      "lastCheckedAt": "2026-12-27T15:39:24.121Z",
       "verification": {
         "lastResult": "pass",
         "lastObserved": {
@@ -212,41 +212,41 @@
           "slot0Available": true,
           "underlying": "0xe92f673ca36c5e2efd2de7628f815f84807e803f",
           "factoryPool": "0x66960ed892daf022c5f282c5316c38cb6f0c1333",
-          "poolTvlUsd": 101094.90794127547,
-          "poolTvlCapturedAt": "2026-12-27T08:39:16.100Z",
+          "poolTvlUsd": 101172.00685646273,
+          "poolTvlCapturedAt": "2026-12-27T15:39:27.402Z",
           "poolReserves": {
-            "token0Amount": 50977.345693,
-            "token1Amount": 172.73814016823977,
-            "stableAmount": 50977.345693,
-            "wrapperAmount": 172.73814016823977,
-            "priceUsdPerWrapper": 290.13605333172535,
+            "token0Amount": 51016.370861,
+            "token1Amount": 172.60414016562888,
+            "stableAmount": 51016.370861,
+            "wrapperAmount": 172.60414016562888,
+            "priceUsdPerWrapper": 290.581882609154,
             "method": "ERC-20 balances held by the Fluxion V3 pool, valued using the pool slot0 price."
           },
           "quoteSimulation": {
             "method": "Fluxion QuoterV2 quoteExactInputSingle; eth_call only, no trade is executed.",
-            "capturedAt": "2026-12-27T08:39:16.100Z",
+            "capturedAt": "2026-12-27T15:39:27.402Z",
             "quoteToken": "0x09bc4e0d864854c6afb6eb9a9cdf58ac190d0df9",
             "quoteTokenSymbol": "USDC",
             "wrapperDecimals": 18,
             "buy100Usd": {
               "amountInUsdc": 100,
-              "amountOutRaw": "342956949019145797",
+              "amountOutRaw": "342431278727624830",
               "initializedTicksCrossed": 0,
-              "wrapperOut": 0.3429569490191458,
-              "impliedUsdPerWrapper": 291.5817868277614
+              "wrapperOut": 0.34243127872762485,
+              "impliedUsdPerWrapper": 292.0293974650065
             },
             "buy1000Usd": {
               "amountInUsdc": 1000,
-              "amountOutRaw": "3369997296241222823",
+              "amountOutRaw": "3364876669996412579",
               "initializedTicksCrossed": 0,
-              "wrapperOut": 3.369997296241223,
-              "impliedUsdPerWrapper": 296.7361431166028
+              "wrapperOut": 3.3648766699964123,
+              "impliedUsdPerWrapper": 297.187712380872
             },
-            "largerTradePriceImpactPercent": 1.767722306978703
+            "largerTradePriceImpactPercent": 1.7663683727195956
           }
         }
       },
-      "lastAttemptAt": "2026-12-27T08:39:13.443Z"
+      "lastAttemptAt": "2026-12-27T15:39:24.121Z"
     },
     {
       "rank": 5,
@@ -257,7 +257,7 @@
       "pool": "0x2cc6a607f3445d826b9e29f507b3a2e3b9dae106",
       "observedTvlUsd": 108990,
       "observedVolumeH24Usd": 23.81,
-      "lastCheckedAt": "2026-12-27T08:39:16.100Z",
+      "lastCheckedAt": "2026-12-27T15:39:27.402Z",
       "verification": {
         "lastResult": "pass",
         "lastObserved": {
@@ -270,7 +270,7 @@
           "underlying": "0x9d275685dc284c8eb1c79f6aba7a63dc75ec890a",
           "factoryPool": "0x2cc6a607f3445d826b9e29f507b3a2e3b9dae106",
           "poolTvlUsd": 117760.92397536867,
-          "poolTvlCapturedAt": "2026-12-27T08:39:18.956Z",
+          "poolTvlCapturedAt": "2026-12-27T15:39:30.671Z",
           "poolReserves": {
             "token0Amount": 59434.574772,
             "token1Amount": 168.91598104056123,
@@ -281,7 +281,7 @@
           },
           "quoteSimulation": {
             "method": "Fluxion QuoterV2 quoteExactInputSingle; eth_call only, no trade is executed.",
-            "capturedAt": "2026-12-27T08:39:18.956Z",
+            "capturedAt": "2026-12-27T15:39:30.671Z",
             "quoteToken": "0x09bc4e0d864854c6afb6eb9a9cdf58ac190d0df9",
             "quoteTokenSymbol": "USDC",
             "wrapperDecimals": 18,
@@ -303,7 +303,7 @@
           }
         }
       },
-      "lastAttemptAt": "2026-12-27T08:39:16.100Z"
+      "lastAttemptAt": "2026-12-27T15:39:27.402Z"
     },
     {
       "rank": 6,
@@ -314,7 +314,7 @@
       "pool": "0xa875ac23d106394d1baaae5bc42b951268bc04e2",
       "observedTvlUsd": 108770,
       "observedVolumeH24Usd": 45.78,
-      "lastCheckedAt": "2026-12-27T08:39:18.956Z",
+      "lastCheckedAt": "2026-12-27T15:39:30.671Z",
       "verification": {
         "lastResult": "pass",
         "lastObserved": {
@@ -326,41 +326,41 @@
           "slot0Available": true,
           "underlying": "0xc845b2894dbddd03858fd2d643b4ef725fe0849d",
           "factoryPool": "0xa875ac23d106394d1baaae5bc42b951268bc04e2",
-          "poolTvlUsd": 90873.55018435953,
-          "poolTvlCapturedAt": "2026-12-27T08:39:21.607Z",
+          "poolTvlUsd": 91092.55600935237,
+          "poolTvlCapturedAt": "2026-12-27T15:39:33.692Z",
           "poolReserves": {
-            "token0Amount": 45797.013663,
-            "token1Amount": 318.8425161718669,
-            "stableAmount": 45797.013663,
-            "wrapperAmount": 318.8425161718669,
-            "priceUsdPerWrapper": 141.37555136173165,
+            "token0Amount": 45906.46525,
+            "token1Amount": 318.07251614615245,
+            "stableAmount": 45906.46525,
+            "wrapperAmount": 318.07251614615245,
+            "priceUsdPerWrapper": 142.06222941497285,
             "method": "ERC-20 balances held by the Fluxion V3 pool, valued using the pool slot0 price."
           },
           "quoteSimulation": {
             "method": "Fluxion QuoterV2 quoteExactInputSingle; eth_call only, no trade is executed.",
-            "capturedAt": "2026-12-27T08:39:21.607Z",
+            "capturedAt": "2026-12-27T15:39:33.692Z",
             "quoteToken": "0x09bc4e0d864854c6afb6eb9a9cdf58ac190d0df9",
             "quoteTokenSymbol": "USDC",
             "wrapperDecimals": 18,
             "buy100Usd": {
               "amountInUsdc": 100,
-              "amountOutRaw": "703654463762473324",
+              "amountOutRaw": "700256996378775027",
               "initializedTicksCrossed": 0,
-              "wrapperOut": 0.7036544637624733,
-              "impliedUsdPerWrapper": 142.11520732106968
+              "wrapperOut": 0.700256996378775,
+              "impliedUsdPerWrapper": 142.8047138652352
             },
             "buy1000Usd": {
               "amountInUsdc": 1000,
-              "amountOutRaw": "6899240753607376402",
+              "amountOutRaw": "6866252511730403425",
               "initializedTicksCrossed": 0,
-              "wrapperOut": 6.899240753607377,
-              "impliedUsdPerWrapper": 144.94348519105296
+              "wrapperOut": 6.866252511730403,
+              "impliedUsdPerWrapper": 145.6398520578126
             },
-            "largerTradePriceImpactPercent": 1.9901303479743504
+            "largerTradePriceImpactPercent": 1.9853253550530026
           }
         }
       },
-      "lastAttemptAt": "2026-12-27T08:39:18.956Z"
+      "lastAttemptAt": "2026-12-27T15:39:30.671Z"
     },
     {
       "rank": 7,
@@ -371,7 +371,7 @@
       "pool": "0x5e7935d70b5d14b6cf36fbde59944533fab96b3c",
       "observedTvlUsd": 106040,
       "observedVolumeH24Usd": 64.05,
-      "lastCheckedAt": "2026-12-27T08:39:21.607Z",
+      "lastCheckedAt": "2026-12-27T15:39:33.692Z",
       "verification": {
         "lastResult": "pass",
         "lastObserved": {
@@ -384,7 +384,7 @@
           "underlying": "0x8ad3c73f833d3f9a523ab01476625f269aeb7cf0",
           "factoryPool": "0x5e7935d70b5d14b6cf36fbde59944533fab96b3c",
           "poolTvlUsd": 105268.08629240966,
-          "poolTvlCapturedAt": "2026-12-27T08:39:24.943Z",
+          "poolTvlCapturedAt": "2026-12-27T15:39:37.110Z",
           "poolReserves": {
             "token0Amount": 53150.24459,
             "token1Amount": 132.88087631319004,
@@ -395,7 +395,7 @@
           },
           "quoteSimulation": {
             "method": "Fluxion QuoterV2 quoteExactInputSingle; eth_call only, no trade is executed.",
-            "capturedAt": "2026-12-27T08:39:24.943Z",
+            "capturedAt": "2026-12-27T15:39:37.110Z",
             "quoteToken": "0x09bc4e0d864854c6afb6eb9a9cdf58ac190d0df9",
             "quoteTokenSymbol": "USDC",
             "wrapperDecimals": 18,
@@ -417,7 +417,7 @@
           }
         }
       },
-      "lastAttemptAt": "2026-12-27T08:39:21.607Z"
+      "lastAttemptAt": "2026-12-27T15:39:33.692Z"
     },
     {
       "rank": 8,
@@ -428,7 +428,7 @@
       "pool": "0x782bd3895a6ac561d0df11b02dd6f9e023f3a497",
       "observedTvlUsd": 100960,
       "observedVolumeH24Usd": 197.91,
-      "lastCheckedAt": "2026-12-27T08:39:24.943Z",
+      "lastCheckedAt": "2026-12-27T15:39:37.110Z",
       "verification": {
         "lastResult": "pass",
         "lastObserved": {
@@ -441,7 +441,7 @@
           "underlying": "0x96702be57cd9777f835117a809c7124fe4ec989a",
           "factoryPool": "0x782bd3895a6ac561d0df11b02dd6f9e023f3a497",
           "poolTvlUsd": 114729.25828513147,
-          "poolTvlCapturedAt": "2026-12-27T08:39:27.922Z",
+          "poolTvlCapturedAt": "2026-12-27T15:39:40.319Z",
           "poolReserves": {
             "token0Amount": 58128.133216,
             "token1Amount": 77.22599273170447,
@@ -452,7 +452,7 @@
           },
           "quoteSimulation": {
             "method": "Fluxion QuoterV2 quoteExactInputSingle; eth_call only, no trade is executed.",
-            "capturedAt": "2026-12-27T08:39:27.922Z",
+            "capturedAt": "2026-12-27T15:39:40.319Z",
             "quoteToken": "0x09bc4e0d864854c6afb6eb9a9cdf58ac190d0df9",
             "quoteTokenSymbol": "USDC",
             "wrapperDecimals": 18,
@@ -474,7 +474,7 @@
           }
         }
       },
-      "lastAttemptAt": "2026-12-27T08:39:24.943Z"
+      "lastAttemptAt": "2026-12-27T15:39:37.110Z"
     },
     {
       "rank": 9,
@@ -485,7 +485,7 @@
       "pool": "0x43cf441f5949d52faa105060239543492193c87e",
       "observedTvlUsd": 91150,
       "observedVolumeH24Usd": 1010,
-      "lastCheckedAt": "2026-12-27T08:39:27.922Z",
+      "lastCheckedAt": "2026-12-27T15:39:40.319Z",
       "verification": {
         "lastResult": "pass",
         "lastObserved": {
@@ -497,41 +497,41 @@
           "slot0Available": true,
           "underlying": "0xfebded1b0986a8ee107f5ab1a1c5a813491deceb",
           "factoryPool": "0x43cf441f5949d52faa105060239543492193c87e",
-          "poolTvlUsd": 71658.78837801536,
-          "poolTvlCapturedAt": "2026-12-27T08:39:30.717Z",
+          "poolTvlUsd": 71798.7233161813,
+          "poolTvlCapturedAt": "2026-12-27T15:39:43.364Z",
           "poolReserves": {
-            "token0Amount": 36055.279255,
-            "token1Amount": 740.9619659773462,
-            "stableAmount": 36055.279255,
-            "wrapperAmount": 740.9619659773462,
-            "priceUsdPerWrapper": 48.050386872494194,
+            "token0Amount": 36124.678001,
+            "token1Amount": 739.5438914808624,
+            "stableAmount": 36124.678001,
+            "wrapperAmount": 739.5438914808624,
+            "priceUsdPerWrapper": 48.23790139588283,
             "method": "ERC-20 balances held by the Fluxion V3 pool, valued using the pool slot0 price."
           },
           "quoteSimulation": {
             "method": "Fluxion QuoterV2 quoteExactInputSingle; eth_call only, no trade is executed.",
-            "capturedAt": "2026-12-27T08:39:30.717Z",
+            "capturedAt": "2026-12-27T15:39:43.364Z",
             "quoteToken": "0x09bc4e0d864854c6afb6eb9a9cdf58ac190d0df9",
             "quoteTokenSymbol": "USDC",
             "wrapperDecimals": 18,
             "buy100Usd": {
               "amountInUsdc": 100,
-              "amountOutRaw": "2069054764662451117",
+              "amountOutRaw": "2061023063018670940",
               "initializedTicksCrossed": 0,
-              "wrapperOut": 2.069054764662451,
-              "impliedUsdPerWrapper": 48.331248504345005
+              "wrapperOut": 2.0610230630186708,
+              "impliedUsdPerWrapper": 48.51959291204404
             },
             "buy1000Usd": {
               "amountInUsdc": 1000,
-              "amountOutRaw": "20178483141731602964",
+              "amountOutRaw": "20101119003696062230",
               "initializedTicksCrossed": 0,
-              "wrapperOut": 20.178483141731604,
-              "impliedUsdPerWrapper": 49.557738952730105
+              "wrapperOut": 20.101119003696063,
+              "impliedUsdPerWrapper": 49.74847419271168
             },
-            "largerTradePriceImpactPercent": 2.537675906044168
+            "largerTradePriceImpactPercent": 2.532752661167925
           }
         }
       },
-      "lastAttemptAt": "2026-12-27T08:39:27.922Z"
+      "lastAttemptAt": "2026-12-27T15:39:40.319Z"
     },
     {
       "rank": 10,
@@ -542,7 +542,7 @@
       "pool": "0x0e1f84a9e388071e20df101b36c14c817bf81953",
       "observedTvlUsd": 90620,
       "observedVolumeH24Usd": 125.86,
-      "lastCheckedAt": "2026-12-27T08:39:30.718Z",
+      "lastCheckedAt": "2026-12-27T15:39:43.364Z",
       "verification": {
         "lastResult": "pass",
         "lastObserved": {
@@ -554,42 +554,42 @@
           "slot0Available": true,
           "underlying": "0xae2f842ef90c0d5213259ab82639d5bbf649b08e",
           "factoryPool": "0x0e1f84a9e388071e20df101b36c14c817bf81953",
-          "poolTvlUsd": 71993.40559138353,
-          "poolTvlCapturedAt": "2026-12-27T08:39:33.751Z",
+          "poolTvlUsd": 72234.38765987355,
+          "poolTvlCapturedAt": "2026-12-27T15:39:46.460Z",
           "poolReserves": {
-            "token0Amount": 36387.164643,
-            "token1Amount": 538.274620587036,
-            "stableAmount": 36387.164643,
-            "wrapperAmount": 538.274620587036,
-            "priceUsdPerWrapper": 66.14883850468705,
+            "token0Amount": 36505.948921,
+            "token1Amount": 536.5067905156599,
+            "stableAmount": 36505.948921,
+            "wrapperAmount": 536.5067905156599,
+            "priceUsdPerWrapper": 66.59456948258456,
             "method": "ERC-20 balances held by the Fluxion V3 pool, valued using the pool slot0 price."
           },
           "quoteSimulation": {
             "method": "Fluxion QuoterV2 quoteExactInputSingle; eth_call only, no trade is executed.",
-            "capturedAt": "2026-12-27T08:39:33.751Z",
+            "capturedAt": "2026-12-27T15:39:46.460Z",
             "quoteToken": "0x09bc4e0d864854c6afb6eb9a9cdf58ac190d0df9",
             "quoteTokenSymbol": "USDC",
             "wrapperDecimals": 18,
             "buy100Usd": {
               "amountInUsdc": 100,
-              "amountOutRaw": "1502931682255034421",
+              "amountOutRaw": "1492886451296269272",
               "initializedTicksCrossed": 0,
-              "wrapperOut": 1.5029316822550343,
-              "impliedUsdPerWrapper": 66.53662384038483
+              "wrapperOut": 1.4928864512962694,
+              "impliedUsdPerWrapper": 66.98433086667124
             },
             "buy1000Usd": {
               "amountInUsdc": 1000,
-              "amountOutRaw": "14655171355829579592",
+              "amountOutRaw": "14558431230953214268",
               "initializedTicksCrossed": 0,
-              "wrapperOut": 14.65517135582958,
-              "impliedUsdPerWrapper": 68.23529904358415
+              "wrapperOut": 14.558431230953214,
+              "impliedUsdPerWrapper": 68.68871955611971
             },
-            "largerTradePriceImpactPercent": 2.5529927807492525
+            "largerTradePriceImpactPercent": 2.544458782220227
           }
         }
       },
-      "lastAttemptAt": "2026-12-27T08:39:30.718Z"
+      "lastAttemptAt": "2026-12-27T15:39:43.364Z"
     }
   ],
-  "updatedAt": "2026-12-27T08:39:37.864Z"
+  "updatedAt": "2026-12-27T15:39:49.437Z"
 }

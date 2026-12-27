@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-27T08:38:19.045Z",
+  "generatedAt": "2026-12-27T15:38:25.449Z",
   "asset": {
     "id": "sheinx-mantle",
     "name": "SHEIN xStock",
@@ -14,8 +14,8 @@
     "contractCreatedAt": "2026-08-24T14:11:30.000Z",
     "firstTransferBlock": 100051222,
     "lastTransferBlock": 102767355,
-    "lastIndexedBlock": 105115188,
-    "lastIndexedAt": "2026-12-27T08:38:08.000Z"
+    "lastIndexedBlock": 105127792,
+    "lastIndexedAt": "2026-12-27T15:38:16.000Z"
   },
   "stats": {
     "transferCount": 23,
@@ -35,7 +35,7 @@
     "lastTransferBlock": 102767355
   },
   "market": {
-    "capturedAt": "2026-12-27T08:38:19.124Z",
+    "capturedAt": "2026-12-27T15:38:25.545Z",
     "pairs": []
   },
   "sources": {
