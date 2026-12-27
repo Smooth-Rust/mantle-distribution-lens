@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-27T01:57:51.549Z",
+  "generatedAt": "2026-12-27T08:37:48.668Z",
   "asset": {
     "id": "nvdax-mantle",
     "name": "NVIDIA xStock",
@@ -14,8 +14,8 @@
     "contractCreatedAt": "2025-11-28T12:56:28.000Z",
     "firstTransferBlock": 88224031,
     "lastTransferBlock": 105027258,
-    "lastIndexedBlock": 105103171,
-    "lastIndexedAt": "2026-12-27T01:57:34.000Z"
+    "lastIndexedBlock": 105115170,
+    "lastIndexedAt": "2026-12-27T08:37:32.000Z"
   },
   "stats": {
     "transferCount": 2879,
@@ -755,7 +755,7 @@
     "lastTransferBlock": 105027258
   },
   "market": {
-    "capturedAt": "2026-12-27T01:57:51.686Z",
+    "capturedAt": "2026-12-27T08:37:48.716Z",
     "pairs": []
   },
   "sources": {
@@ -767,9 +767,9 @@
         "url": "https://mantle.drpc.org"
       },
       {
-        "id": "mantle-public",
-        "label": "Mantle Public RPC",
-        "url": "https://rpc.mantle.xyz"
+        "id": "publicnode-mantle",
+        "label": "PublicNode Mantle RPC",
+        "url": "https://mantle-rpc.publicnode.com"
       }
     ],
     "explorer": "https://mantlescan.xyz/token/0xc845b2894dbddd03858fd2d643b4ef725fe0849d",
