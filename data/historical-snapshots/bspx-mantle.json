@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-27T15:38:17.961Z",
+  "generatedAt": "2026-12-27T19:59:20.097Z",
   "asset": {
     "id": "bspx-mantle",
     "name": "Bending Spoons xStock",
@@ -14,8 +14,8 @@
     "contractCreatedAt": "2026-06-29T10:00:02.000Z",
     "firstTransferBlock": 97307407,
     "lastTransferBlock": 104989564,
-    "lastIndexedBlock": 105127788,
-    "lastIndexedAt": "2026-12-27T15:38:08.000Z"
+    "lastIndexedBlock": 105135622,
+    "lastIndexedAt": "2026-12-27T19:59:16.000Z"
   },
   "stats": {
     "transferCount": 187,
@@ -49,7 +49,7 @@
     "lastTransferBlock": 104989564
   },
   "market": {
-    "capturedAt": "2026-12-27T15:38:18.088Z",
+    "capturedAt": "2026-12-27T19:59:20.157Z",
     "pairs": []
   },
   "sources": {
@@ -59,11 +59,6 @@
         "id": "mantle-public",
         "label": "Mantle Public RPC",
         "url": "https://rpc.mantle.xyz"
-      },
-      {
-        "id": "publicnode-mantle",
-        "label": "PublicNode Mantle RPC",
-        "url": "https://mantle-rpc.publicnode.com"
       }
     ],
     "explorer": "https://mantlescan.xyz/token/0x7796f4e23a62ef3653829c21032a9e24beaf4cf5",

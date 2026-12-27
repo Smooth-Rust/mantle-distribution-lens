@@ -4,7 +4,7 @@
     "name": "Mantle",
     "chainId": 5000
   },
-  "generatedAt": "2026-12-27T15:38:54.654Z",
+  "generatedAt": "2026-12-27T19:59:38.354Z",
   "methodology": "V28 uses full historical snapshots when available. Fluxion routes are verified onchain; quote simulations are separate from third-party TVL observations.",
   "assets": [
     {
@@ -25,8 +25,8 @@
       },
       "coverageMode": "historical_pilot_with_recent_comparison",
       "recentSnapshot": "data/recent-snapshots/spcxx-mantle.json",
-      "lastSnapshotAttemptAt": "2026-12-27T15:38:54.304Z",
-      "lastSnapshotSuccessAt": "2026-12-27T15:38:54.304Z",
+      "lastSnapshotAttemptAt": "2026-12-27T19:59:38.003Z",
+      "lastSnapshotSuccessAt": "2026-12-27T19:59:38.003Z",
       "lastRpcUsed": "dRPC Mantle RPC"
     },
     {
@@ -47,8 +47,8 @@
       },
       "coverageMode": "historical_with_recent_comparison",
       "recentSnapshot": "data/recent-snapshots/spyx-mantle.json",
-      "lastSnapshotAttemptAt": "2026-12-27T15:37:18.534Z",
-      "lastSnapshotSuccessAt": "2026-12-27T15:37:18.534Z",
+      "lastSnapshotAttemptAt": "2026-12-27T19:58:53.452Z",
+      "lastSnapshotSuccessAt": "2026-12-27T19:58:53.452Z",
       "lastRpcUsed": "Mantle Public RPC"
     },
     {
@@ -69,8 +69,8 @@
       },
       "coverageMode": "historical_with_recent_comparison",
       "recentSnapshot": "data/recent-snapshots/hoodx-mantle.json",
-      "lastSnapshotAttemptAt": "2026-12-27T15:37:11.401Z",
-      "lastSnapshotSuccessAt": "2026-12-27T15:37:11.401Z",
+      "lastSnapshotAttemptAt": "2026-12-27T19:58:53.492Z",
+      "lastSnapshotSuccessAt": "2026-12-27T19:58:53.492Z",
       "lastRpcUsed": "PublicNode Mantle RPC"
     },
     {
@@ -91,8 +91,8 @@
       },
       "coverageMode": "historical_with_recent_comparison",
       "recentSnapshot": "data/recent-snapshots/qqqx-mantle.json",
-      "lastSnapshotAttemptAt": "2026-12-27T15:37:24.076Z",
-      "lastSnapshotSuccessAt": "2026-12-27T15:37:24.076Z",
+      "lastSnapshotAttemptAt": "2026-12-27T19:59:03.309Z",
+      "lastSnapshotSuccessAt": "2026-12-27T19:59:03.309Z",
       "lastRpcUsed": "dRPC Mantle RPC"
     },
     {
@@ -113,8 +113,8 @@
       },
       "coverageMode": "historical_with_recent_comparison",
       "recentSnapshot": "data/recent-snapshots/googlx-mantle.json",
-      "lastSnapshotAttemptAt": "2026-12-27T15:37:31.159Z",
-      "lastSnapshotSuccessAt": "2026-12-27T15:37:31.159Z",
+      "lastSnapshotAttemptAt": "2026-12-27T19:59:03.306Z",
+      "lastSnapshotSuccessAt": "2026-12-27T19:59:03.306Z",
       "lastRpcUsed": "dRPC Mantle RPC"
     },
     {
@@ -135,8 +135,8 @@
       },
       "coverageMode": "historical_with_recent_comparison",
       "recentSnapshot": "data/recent-snapshots/aaplx-mantle.json",
-      "lastSnapshotAttemptAt": "2026-12-27T15:37:43.607Z",
-      "lastSnapshotSuccessAt": "2026-12-27T15:37:43.607Z",
+      "lastSnapshotAttemptAt": "2026-12-27T19:59:10.099Z",
+      "lastSnapshotSuccessAt": "2026-12-27T19:59:10.099Z",
       "lastRpcUsed": "dRPC Mantle RPC"
     },
     {
@@ -157,8 +157,8 @@
       },
       "coverageMode": "historical_with_recent_comparison",
       "recentSnapshot": "data/recent-snapshots/nvdax-mantle.json",
-      "lastSnapshotAttemptAt": "2026-12-27T15:37:46.845Z",
-      "lastSnapshotSuccessAt": "2026-12-27T15:37:46.845Z",
+      "lastSnapshotAttemptAt": "2026-12-27T19:59:10.059Z",
+      "lastSnapshotSuccessAt": "2026-12-27T19:59:10.059Z",
       "lastRpcUsed": "dRPC Mantle RPC"
     },
     {
@@ -179,8 +179,8 @@
       },
       "coverageMode": "historical_with_recent_comparison",
       "recentSnapshot": "data/recent-snapshots/tslax-mantle.json",
-      "lastSnapshotAttemptAt": "2026-12-27T15:37:51.026Z",
-      "lastSnapshotSuccessAt": "2026-12-27T15:37:51.026Z",
+      "lastSnapshotAttemptAt": "2026-12-27T19:59:11.295Z",
+      "lastSnapshotSuccessAt": "2026-12-27T19:59:11.295Z",
       "lastRpcUsed": "Mantle Public RPC"
     },
     {
@@ -201,8 +201,8 @@
       },
       "coverageMode": "historical_with_recent_comparison",
       "recentSnapshot": "data/recent-snapshots/metax-mantle.json",
-      "lastSnapshotAttemptAt": "2026-12-27T15:38:02.477Z",
-      "lastSnapshotSuccessAt": "2026-12-27T15:38:02.477Z",
+      "lastSnapshotAttemptAt": "2026-12-27T19:59:17.141Z",
+      "lastSnapshotSuccessAt": "2026-12-27T19:59:17.141Z",
       "lastRpcUsed": "dRPC Mantle RPC"
     },
     {
@@ -223,8 +223,8 @@
       },
       "coverageMode": "historical_with_recent_comparison",
       "recentSnapshot": "data/recent-snapshots/crclx-mantle.json",
-      "lastSnapshotAttemptAt": "2026-12-27T15:38:10.653Z",
-      "lastSnapshotSuccessAt": "2026-12-27T15:38:10.653Z",
+      "lastSnapshotAttemptAt": "2026-12-27T19:59:17.866Z",
+      "lastSnapshotSuccessAt": "2026-12-27T19:59:17.866Z",
       "lastRpcUsed": "dRPC Mantle RPC"
     },
     {
@@ -245,8 +245,8 @@
       },
       "coverageMode": "historical_with_recent_comparison",
       "recentSnapshot": "data/recent-snapshots/mstrx-mantle.json",
-      "lastSnapshotAttemptAt": "2026-12-27T15:38:02.983Z",
-      "lastSnapshotSuccessAt": "2026-12-27T15:38:02.983Z",
+      "lastSnapshotAttemptAt": "2026-12-27T19:59:18.433Z",
+      "lastSnapshotSuccessAt": "2026-12-27T19:59:18.433Z",
       "lastRpcUsed": "PublicNode Mantle RPC"
     },
     {
@@ -266,8 +266,8 @@
         "quoteToken": "0x09bc4e0d864854c6afb6eb9a9cdf58ac190d0df9"
       },
       "coverageMode": "historical_with_recent_comparison",
-      "lastSnapshotAttemptAt": "2026-12-27T15:38:10.544Z",
-      "lastSnapshotSuccessAt": "2026-12-27T15:38:10.544Z",
+      "lastSnapshotAttemptAt": "2026-12-27T19:59:19.167Z",
+      "lastSnapshotSuccessAt": "2026-12-27T19:59:19.167Z",
       "lastRpcUsed": "Mantle Public RPC"
     },
     {
@@ -287,8 +287,8 @@
         "quoteToken": "0x09bc4e0d864854c6afb6eb9a9cdf58ac190d0df9"
       },
       "coverageMode": "historical_with_recent_comparison",
-      "lastSnapshotAttemptAt": "2026-12-27T15:38:18.089Z",
-      "lastSnapshotSuccessAt": "2026-12-27T15:38:18.089Z",
+      "lastSnapshotAttemptAt": "2026-12-27T19:59:20.158Z",
+      "lastSnapshotSuccessAt": "2026-12-27T19:59:20.158Z",
       "lastRpcUsed": "Mantle Public RPC"
     },
     {
@@ -308,8 +308,8 @@
         "quoteToken": "0x09bc4e0d864854c6afb6eb9a9cdf58ac190d0df9"
       },
       "coverageMode": "historical_with_recent_comparison",
-      "lastSnapshotAttemptAt": "2026-12-27T15:38:23.415Z",
-      "lastSnapshotSuccessAt": "2026-12-27T15:38:23.415Z",
+      "lastSnapshotAttemptAt": "2026-12-27T19:59:28.978Z",
+      "lastSnapshotSuccessAt": "2026-12-27T19:59:28.978Z",
       "lastRpcUsed": "dRPC Mantle RPC"
     },
     {
@@ -329,8 +329,8 @@
         "quoteToken": "0x09bc4e0d864854c6afb6eb9a9cdf58ac190d0df9"
       },
       "coverageMode": "historical_with_recent_comparison",
-      "lastSnapshotAttemptAt": "2026-12-27T15:38:25.546Z",
-      "lastSnapshotSuccessAt": "2026-12-27T15:38:25.546Z",
+      "lastSnapshotAttemptAt": "2026-12-27T19:59:21.463Z",
+      "lastSnapshotSuccessAt": "2026-12-27T19:59:21.463Z",
       "lastRpcUsed": "Mantle Public RPC"
     },
     {
@@ -350,8 +350,8 @@
         "quoteToken": "0x09bc4e0d864854c6afb6eb9a9cdf58ac190d0df9"
       },
       "coverageMode": "historical_with_recent_comparison",
-      "lastSnapshotAttemptAt": "2026-12-27T15:38:40.484Z",
-      "lastSnapshotSuccessAt": "2026-12-27T15:38:40.484Z",
+      "lastSnapshotAttemptAt": "2026-12-27T19:59:31.362Z",
+      "lastSnapshotSuccessAt": "2026-12-27T19:59:31.362Z",
       "lastRpcUsed": "dRPC Mantle RPC"
     },
     {
@@ -371,8 +371,8 @@
         "quoteToken": "0x09bc4e0d864854c6afb6eb9a9cdf58ac190d0df9"
       },
       "coverageMode": "historical_with_recent_comparison",
-      "lastSnapshotAttemptAt": "2026-12-27T15:38:38.662Z",
-      "lastSnapshotSuccessAt": "2026-12-27T15:38:38.662Z",
+      "lastSnapshotAttemptAt": "2026-12-27T19:59:35.605Z",
+      "lastSnapshotSuccessAt": "2026-12-27T19:59:35.605Z",
       "lastRpcUsed": "dRPC Mantle RPC"
     }
   ]
