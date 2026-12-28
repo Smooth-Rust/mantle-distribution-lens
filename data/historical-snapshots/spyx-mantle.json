@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-27T23:40:17.980Z",
+  "generatedAt": "2026-12-28T03:23:33.837Z",
   "asset": {
     "id": "spyx-mantle",
     "name": "SP500 xStock",
@@ -14,8 +14,8 @@
     "contractCreatedAt": "2025-11-28T14:00:20.000Z",
     "firstTransferBlock": 88224031,
     "lastTransferBlock": 104350753,
-    "lastIndexedBlock": 105142251,
-    "lastIndexedAt": "2026-12-27T23:40:14.000Z"
+    "lastIndexedBlock": 105148949,
+    "lastIndexedAt": "2026-12-28T03:23:30.000Z"
   },
   "stats": {
     "transferCount": 740,
@@ -110,7 +110,7 @@
     "lastTransferBlock": 104350753
   },
   "market": {
-    "capturedAt": "2026-12-27T23:40:18.116Z",
+    "capturedAt": "2026-12-28T03:23:33.879Z",
     "pairs": []
   },
   "sources": {
