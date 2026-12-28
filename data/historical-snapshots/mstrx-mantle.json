@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-28T12:17:57.290Z",
+  "generatedAt": "2026-12-28T22:36:30.428Z",
   "asset": {
     "id": "mstrx-mantle",
     "name": "MicroStrategy xStock",
@@ -14,8 +14,8 @@
     "contractCreatedAt": "2025-11-28T13:43:42.000Z",
     "firstTransferBlock": 88224031,
     "lastTransferBlock": 105041475,
-    "lastIndexedBlock": 105164982,
-    "lastIndexedAt": "2026-12-28T12:17:56.000Z"
+    "lastIndexedBlock": 105183538,
+    "lastIndexedAt": "2026-12-28T22:36:28.000Z"
   },
   "stats": {
     "transferCount": 1747,
@@ -59,7 +59,7 @@
     "lastTransferBlock": 105041475
   },
   "market": {
-    "capturedAt": "2026-12-28T12:17:57.397Z",
+    "capturedAt": "2026-12-28T22:36:30.471Z",
     "pairs": []
   },
   "sources": {
