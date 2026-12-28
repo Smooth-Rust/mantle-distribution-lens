@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-28T03:24:26.476Z",
+  "generatedAt": "2026-12-28T12:18:46.505Z",
   "asset": {
     "id": "spcxx-mantle",
     "name": "Tokenized SpaceX",
@@ -14,8 +14,8 @@
     "contractCreatedAt": "2026-06-01T14:01:52.000Z",
     "firstTransferBlock": 96524963,
     "lastTransferBlock": 104956025,
-    "lastIndexedBlock": 105148974,
-    "lastIndexedAt": "2026-12-28T03:24:20.000Z"
+    "lastIndexedBlock": 105164997,
+    "lastIndexedAt": "2026-12-28T12:18:26.000Z"
   },
   "stats": {
     "transferCount": 6736,
@@ -128,7 +128,7 @@
     "lastTransferBlock": 104956025
   },
   "market": {
-    "capturedAt": "2026-12-28T03:24:26.530Z",
+    "capturedAt": "2026-12-28T12:18:46.607Z",
     "pairs": []
   },
   "sources": {
@@ -140,9 +140,9 @@
         "url": "https://mantle.drpc.org"
       },
       {
-        "id": "mantle-public",
-        "label": "Mantle Public RPC",
-        "url": "https://rpc.mantle.xyz"
+        "id": "publicnode-mantle",
+        "label": "PublicNode Mantle RPC",
+        "url": "https://mantle-rpc.publicnode.com"
       }
     ],
     "explorer": "https://mantlescan.xyz/token/0x68fa48b1c2fe52b3d776e1953e0e782b5044ce28",

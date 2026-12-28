@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-28T03:24:11.373Z",
+  "generatedAt": "2026-12-28T12:17:56.314Z",
   "asset": {
     "id": "metax-mantle",
     "name": "Meta xStock",
@@ -14,8 +14,8 @@
     "contractCreatedAt": "2025-11-28T12:58:50.000Z",
     "firstTransferBlock": 88224031,
     "lastTransferBlock": 105027240,
-    "lastIndexedBlock": 105148961,
-    "lastIndexedAt": "2026-12-28T03:23:54.000Z"
+    "lastIndexedBlock": 105164972,
+    "lastIndexedAt": "2026-12-28T12:17:36.000Z"
   },
   "stats": {
     "transferCount": 562,
@@ -75,7 +75,7 @@
     "lastTransferBlock": 105027240
   },
   "market": {
-    "capturedAt": "2026-12-28T03:24:11.477Z",
+    "capturedAt": "2026-12-28T12:17:56.547Z",
     "pairs": []
   },
   "sources": {
@@ -87,9 +87,9 @@
         "url": "https://mantle.drpc.org"
       },
       {
-        "id": "mantle-public",
-        "label": "Mantle Public RPC",
-        "url": "https://rpc.mantle.xyz"
+        "id": "publicnode-mantle",
+        "label": "PublicNode Mantle RPC",
+        "url": "https://mantle-rpc.publicnode.com"
       }
     ],
     "explorer": "https://mantlescan.xyz/token/0x96702be57cd9777f835117a809c7124fe4ec989a",
