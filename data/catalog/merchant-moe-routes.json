@@ -24,9 +24,9 @@
       "verification": {
         "status": "pending",
         "lastError": "DexScreener did not return a usable USD price for the exact Merchant Moe pool",
-        "lastAttemptAt": "2026-12-29T04:26:18.765Z"
+        "lastAttemptAt": "2026-12-29T13:01:10.558Z"
       }
     }
   ],
-  "updatedAt": "2026-12-29T04:26:18.765Z"
+  "updatedAt": "2026-12-29T13:01:10.558Z"
 }
