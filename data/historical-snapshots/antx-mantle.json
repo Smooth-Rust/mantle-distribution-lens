@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-28T22:36:37.515Z",
+  "generatedAt": "2026-12-29T04:24:35.576Z",
   "asset": {
     "id": "antx-mantle",
     "name": "Anthropic xStock",
@@ -14,8 +14,8 @@
     "contractCreatedAt": "2026-11-02T19:43:14.000Z",
     "firstTransferBlock": 103449500,
     "lastTransferBlock": 105017332,
-    "lastIndexedBlock": 105183538,
-    "lastIndexedAt": "2026-12-28T22:36:28.000Z"
+    "lastIndexedBlock": 105193977,
+    "lastIndexedAt": "2026-12-29T04:24:26.000Z"
   },
   "stats": {
     "transferCount": 5079,
@@ -58,7 +58,7 @@
     "lastTransferBlock": 105017332
   },
   "market": {
-    "capturedAt": "2026-12-28T22:36:37.578Z",
+    "capturedAt": "2026-12-29T04:24:35.712Z",
     "pairs": []
   },
   "sources": {
