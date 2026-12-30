@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-30T16:38:23.939Z",
+  "generatedAt": "2026-12-30T22:27:24.211Z",
   "asset": {
     "id": "spcxx-mantle",
     "name": "Tokenized SpaceX",
@@ -13,12 +13,12 @@
     "contractCreatedBlock": 96096100,
     "contractCreatedAt": "2026-06-01T14:01:52.000Z",
     "firstTransferBlock": 96524963,
-    "lastTransferBlock": 105233747,
-    "lastIndexedBlock": 105259189,
-    "lastIndexedAt": "2026-12-30T16:38:10.000Z"
+    "lastTransferBlock": 105262000,
+    "lastIndexedBlock": 105269659,
+    "lastIndexedAt": "2026-12-30T22:27:10.000Z"
   },
   "stats": {
-    "transferCount": 6739,
+    "transferCount": 6743,
     "walletAddresses": [
       "0x5f7a4c11bde4f218f0025ef444c369d838ffa2ad",
       "0x2f943ee1dd4b4afb07320ca5765b4616c1ff7a87",
@@ -121,22 +121,24 @@
       "0x4a15deef03179bc5196041939fd093d6885d0b71",
       "0x8aacd27961f336b34c47492ceb68f5c743b0d304",
       "0xd96a2a74e6d8330cb62d85d69aef1f10c90db604",
-      "0x1231deb6f5749ef6ce6943a275a1d3e7486f4eae"
+      "0x1231deb6f5749ef6ce6943a275a1d3e7486f4eae",
+      "0x18f202a33fd7774042e2f9bda19b0677ff6e0bb7",
+      "0x26ab8f21e4c179627d96a34f799002177224f4d1"
     ],
     "mints": 2,
     "burns": 1,
     "firstTransferBlock": 96524963,
-    "lastTransferBlock": 105233747
+    "lastTransferBlock": 105262000
   },
   "market": {
-    "capturedAt": "2026-12-30T16:38:23.994Z",
+    "capturedAt": "2026-12-30T22:27:24.251Z",
     "pairs": [
       {
         "dexId": "merchantmoe",
         "pairAddress": "0xd14B0DcD319551AE4D7B12787c00EE1C1f9E1d2E",
-        "priceUsd": "155.084",
-        "liquidityUsd": 552.91,
-        "volumeH24": 121.25,
+        "priceUsd": "149.033",
+        "liquidityUsd": 544.21,
+        "volumeH24": 166.42,
         "url": "https://dexscreener.com/mantle/0xd14b0dcd319551ae4d7b12787c00ee1c1f9e1d2e"
       }
     ]

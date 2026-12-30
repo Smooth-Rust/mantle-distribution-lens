@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-30T16:37:32.136Z",
+  "generatedAt": "2026-12-30T22:26:42.943Z",
   "asset": {
     "id": "metax-mantle",
     "name": "Meta xStock",
@@ -14,8 +14,8 @@
     "contractCreatedAt": "2025-11-28T12:58:50.000Z",
     "firstTransferBlock": 88224031,
     "lastTransferBlock": 105256153,
-    "lastIndexedBlock": 105259163,
-    "lastIndexedAt": "2026-12-30T16:37:18.000Z"
+    "lastIndexedBlock": 105269637,
+    "lastIndexedAt": "2026-12-30T22:26:26.000Z"
   },
   "stats": {
     "transferCount": 564,
@@ -75,7 +75,7 @@
     "lastTransferBlock": 105256153
   },
   "market": {
-    "capturedAt": "2026-12-30T16:37:32.194Z",
+    "capturedAt": "2026-12-30T22:26:42.992Z",
     "pairs": []
   },
   "sources": {
