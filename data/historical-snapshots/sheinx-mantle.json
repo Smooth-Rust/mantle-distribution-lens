@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-30T01:40:42.651Z",
+  "generatedAt": "2026-12-30T08:43:21.917Z",
   "asset": {
     "id": "sheinx-mantle",
     "name": "SHEIN xStock",
@@ -14,8 +14,8 @@
     "contractCreatedAt": "2026-08-24T14:11:30.000Z",
     "firstTransferBlock": 100051222,
     "lastTransferBlock": 102767355,
-    "lastIndexedBlock": 105232264,
-    "lastIndexedAt": "2026-12-30T01:40:40.000Z"
+    "lastIndexedBlock": 105244940,
+    "lastIndexedAt": "2026-12-30T08:43:12.000Z"
   },
   "stats": {
     "transferCount": 23,
@@ -35,7 +35,7 @@
     "lastTransferBlock": 102767355
   },
   "market": {
-    "capturedAt": "2026-12-30T01:40:42.701Z",
+    "capturedAt": "2026-12-30T08:43:21.983Z",
     "pairs": []
   },
   "sources": {
@@ -45,6 +45,11 @@
         "id": "mantle-public",
         "label": "Mantle Public RPC",
         "url": "https://rpc.mantle.xyz"
+      },
+      {
+        "id": "publicnode-mantle",
+        "label": "PublicNode Mantle RPC",
+        "url": "https://mantle-rpc.publicnode.com"
       }
     ],
     "explorer": "https://mantlescan.xyz/token/0x4d0ba049c430a7a80a61e7ebdf50b6daac6c3bd6",

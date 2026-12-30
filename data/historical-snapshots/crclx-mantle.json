@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-30T01:40:41.170Z",
+  "generatedAt": "2026-12-30T08:43:06.822Z",
   "asset": {
     "id": "crclx-mantle",
     "name": "Circle xStock",
@@ -14,8 +14,8 @@
     "contractCreatedAt": "2025-11-28T13:57:52.000Z",
     "firstTransferBlock": 88224031,
     "lastTransferBlock": 105141891,
-    "lastIndexedBlock": 105232258,
-    "lastIndexedAt": "2026-12-30T01:40:28.000Z"
+    "lastIndexedBlock": 105244929,
+    "lastIndexedAt": "2026-12-30T08:42:50.000Z"
   },
   "stats": {
     "transferCount": 4648,
@@ -851,7 +851,7 @@
     "lastTransferBlock": 105141891
   },
   "market": {
-    "capturedAt": "2026-12-30T01:40:41.225Z",
+    "capturedAt": "2026-12-30T08:43:06.876Z",
     "pairs": []
   },
   "sources": {
@@ -863,9 +863,9 @@
         "url": "https://mantle.drpc.org"
       },
       {
-        "id": "mantle-public",
-        "label": "Mantle Public RPC",
-        "url": "https://rpc.mantle.xyz"
+        "id": "publicnode-mantle",
+        "label": "PublicNode Mantle RPC",
+        "url": "https://mantle-rpc.publicnode.com"
       }
     ],
     "explorer": "https://mantlescan.xyz/token/0xfebded1b0986a8ee107f5ab1a1c5a813491deceb",

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-30T01:40:10.814Z",
+  "generatedAt": "2026-12-30T08:42:31.572Z",
   "asset": {
     "id": "googlx-mantle",
     "name": "Alphabet xStock",
@@ -14,8 +14,8 @@
     "contractCreatedAt": "2025-11-28T12:59:34.000Z",
     "firstTransferBlock": 88224031,
     "lastTransferBlock": 105027253,
-    "lastIndexedBlock": 105232244,
-    "lastIndexedAt": "2026-12-30T01:40:00.000Z"
+    "lastIndexedBlock": 105244913,
+    "lastIndexedAt": "2026-12-30T08:42:18.000Z"
   },
   "stats": {
     "transferCount": 594,
@@ -157,7 +157,7 @@
     "lastTransferBlock": 105027253
   },
   "market": {
-    "capturedAt": "2026-12-30T01:40:10.873Z",
+    "capturedAt": "2026-12-30T08:42:31.613Z",
     "pairs": []
   },
   "sources": {
@@ -169,9 +169,9 @@
         "url": "https://mantle.drpc.org"
       },
       {
-        "id": "mantle-public",
-        "label": "Mantle Public RPC",
-        "url": "https://rpc.mantle.xyz"
+        "id": "publicnode-mantle",
+        "label": "PublicNode Mantle RPC",
+        "url": "https://mantle-rpc.publicnode.com"
       }
     ],
     "explorer": "https://mantlescan.xyz/token/0xe92f673ca36c5e2efd2de7628f815f84807e803f",
