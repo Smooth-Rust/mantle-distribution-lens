@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-30T08:42:31.572Z",
+  "generatedAt": "2026-12-30T16:37:05.924Z",
   "asset": {
     "id": "googlx-mantle",
     "name": "Alphabet xStock",
@@ -14,8 +14,8 @@
     "contractCreatedAt": "2025-11-28T12:59:34.000Z",
     "firstTransferBlock": 88224031,
     "lastTransferBlock": 105027253,
-    "lastIndexedBlock": 105244913,
-    "lastIndexedAt": "2026-12-30T08:42:18.000Z"
+    "lastIndexedBlock": 105259150,
+    "lastIndexedAt": "2026-12-30T16:36:52.000Z"
   },
   "stats": {
     "transferCount": 594,
@@ -157,7 +157,7 @@
     "lastTransferBlock": 105027253
   },
   "market": {
-    "capturedAt": "2026-12-30T08:42:31.613Z",
+    "capturedAt": "2026-12-30T16:37:05.980Z",
     "pairs": []
   },
   "sources": {

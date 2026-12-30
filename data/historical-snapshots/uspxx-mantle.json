@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-30T08:43:37.360Z",
+  "generatedAt": "2026-12-30T16:38:11.103Z",
   "asset": {
     "id": "uspxx-mantle",
     "name": "Franklin U.S. Equity Index xStock",
@@ -14,8 +14,8 @@
     "contractCreatedAt": "2026-05-13T10:58:44.000Z",
     "firstTransferBlock": 95283352,
     "lastTransferBlock": 104016131,
-    "lastIndexedBlock": 105244945,
-    "lastIndexedAt": "2026-12-30T08:43:22.000Z"
+    "lastIndexedBlock": 105259181,
+    "lastIndexedAt": "2026-12-30T16:37:54.000Z"
   },
   "stats": {
     "transferCount": 48,
@@ -43,7 +43,7 @@
     "lastTransferBlock": 104016131
   },
   "market": {
-    "capturedAt": "2026-12-30T08:43:37.426Z",
+    "capturedAt": "2026-12-30T16:38:11.222Z",
     "pairs": []
   },
   "sources": {
