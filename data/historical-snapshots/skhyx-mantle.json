@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-31T02:58:54.538Z",
+  "generatedAt": "2026-12-31T10:32:23.783Z",
   "asset": {
     "id": "skhyx-mantle",
     "name": "SK hynix xStock",
@@ -14,8 +14,8 @@
     "contractCreatedAt": "2026-07-03T13:55:42.000Z",
     "firstTransferBlock": 97725394,
     "lastTransferBlock": 102918680,
-    "lastIndexedBlock": 105277807,
-    "lastIndexedAt": "2026-12-31T02:58:46.000Z"
+    "lastIndexedBlock": 105291408,
+    "lastIndexedAt": "2026-12-31T10:32:08.000Z"
   },
   "stats": {
     "transferCount": 14,
@@ -34,7 +34,7 @@
     "lastTransferBlock": 102918680
   },
   "market": {
-    "capturedAt": "2026-12-31T02:58:54.605Z",
+    "capturedAt": "2026-12-31T10:32:23.853Z",
     "pairs": []
   },
   "sources": {
@@ -46,9 +46,9 @@
         "url": "https://mantle.drpc.org"
       },
       {
-        "id": "mantle-public",
-        "label": "Mantle Public RPC",
-        "url": "https://rpc.mantle.xyz"
+        "id": "publicnode-mantle",
+        "label": "PublicNode Mantle RPC",
+        "url": "https://mantle-rpc.publicnode.com"
       }
     ],
     "explorer": "https://mantlescan.xyz/token/0x58100046a4afcd4ee4fadbd4244f3f895a341c56",
