@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-31T18:02:59.397Z",
+  "generatedAt": "2026-12-31T23:24:47.710Z",
   "asset": {
     "id": "hoodx-mantle",
     "name": "Robinhood xStock",
@@ -14,8 +14,8 @@
     "contractCreatedAt": "2025-11-28T13:46:00.000Z",
     "firstTransferBlock": 88224031,
     "lastTransferBlock": 105304702,
-    "lastIndexedBlock": 105304933,
-    "lastIndexedAt": "2026-12-31T18:02:58.000Z"
+    "lastIndexedBlock": 105314587,
+    "lastIndexedAt": "2026-12-31T23:24:46.000Z"
   },
   "stats": {
     "transferCount": 3127,
@@ -98,7 +98,7 @@
     "lastTransferBlock": 105304702
   },
   "market": {
-    "capturedAt": "2026-12-31T18:02:59.454Z",
+    "capturedAt": "2026-12-31T23:24:47.836Z",
     "pairs": []
   },
   "sources": {

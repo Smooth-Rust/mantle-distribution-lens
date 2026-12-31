@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-31T18:03:06.267Z",
+  "generatedAt": "2026-12-31T23:24:48.308Z",
   "asset": {
     "id": "spyx-mantle",
     "name": "SP500 xStock",
@@ -14,8 +14,8 @@
     "contractCreatedAt": "2025-11-28T14:00:20.000Z",
     "firstTransferBlock": 88224031,
     "lastTransferBlock": 104350753,
-    "lastIndexedBlock": 105304932,
-    "lastIndexedAt": "2026-12-31T18:02:56.000Z"
+    "lastIndexedBlock": 105314586,
+    "lastIndexedAt": "2026-12-31T23:24:44.000Z"
   },
   "stats": {
     "transferCount": 740,
@@ -110,7 +110,7 @@
     "lastTransferBlock": 104350753
   },
   "market": {
-    "capturedAt": "2026-12-31T18:03:06.323Z",
+    "capturedAt": "2026-12-31T23:24:48.407Z",
     "pairs": []
   },
   "sources": {
@@ -120,11 +120,6 @@
         "id": "mantle-public",
         "label": "Mantle Public RPC",
         "url": "https://rpc.mantle.xyz"
-      },
-      {
-        "id": "publicnode-mantle",
-        "label": "PublicNode Mantle RPC",
-        "url": "https://mantle-rpc.publicnode.com"
       }
     ],
     "explorer": "https://mantlescan.xyz/token/0x90a2a4c76b5d8c0bc892a69ea28aa775a8f2dd48",

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-31T18:03:24.910Z",
+  "generatedAt": "2026-12-31T23:25:07.985Z",
   "asset": {
     "id": "aaplx-mantle",
     "name": "Apple xStock",
@@ -14,8 +14,8 @@
     "contractCreatedAt": "2025-11-28T12:52:58.000Z",
     "firstTransferBlock": 88224031,
     "lastTransferBlock": 105277189,
-    "lastIndexedBlock": 105304940,
-    "lastIndexedAt": "2026-12-31T18:03:12.000Z"
+    "lastIndexedBlock": 105314593,
+    "lastIndexedAt": "2026-12-31T23:24:58.000Z"
   },
   "stats": {
     "transferCount": 3709,
@@ -105,7 +105,7 @@
     "lastTransferBlock": 105277189
   },
   "market": {
-    "capturedAt": "2026-12-31T18:03:24.955Z",
+    "capturedAt": "2026-12-31T23:25:08.131Z",
     "pairs": []
   },
   "sources": {
@@ -117,9 +117,9 @@
         "url": "https://mantle.drpc.org"
       },
       {
-        "id": "publicnode-mantle",
-        "label": "PublicNode Mantle RPC",
-        "url": "https://mantle-rpc.publicnode.com"
+        "id": "mantle-public",
+        "label": "Mantle Public RPC",
+        "url": "https://rpc.mantle.xyz"
       }
     ],
     "explorer": "https://mantlescan.xyz/token/0x9d275685dc284c8eb1c79f6aba7a63dc75ec890a",

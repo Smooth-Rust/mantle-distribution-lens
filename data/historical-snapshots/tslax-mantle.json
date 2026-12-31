@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-31T18:03:32.312Z",
+  "generatedAt": "2026-12-31T23:25:09.492Z",
   "asset": {
     "id": "tslax-mantle",
     "name": "Tesla xStock",
@@ -14,8 +14,8 @@
     "contractCreatedAt": "2025-11-28T13:01:18.000Z",
     "firstTransferBlock": 88224031,
     "lastTransferBlock": 104907856,
-    "lastIndexedBlock": 105304945,
-    "lastIndexedAt": "2026-12-31T18:03:22.000Z"
+    "lastIndexedBlock": 105314597,
+    "lastIndexedAt": "2026-12-31T23:25:06.000Z"
   },
   "stats": {
     "transferCount": 2504,
@@ -821,7 +821,7 @@
     "lastTransferBlock": 104907856
   },
   "market": {
-    "capturedAt": "2026-12-31T18:03:32.353Z",
+    "capturedAt": "2026-12-31T23:25:09.561Z",
     "pairs": []
   },
   "sources": {
@@ -831,11 +831,6 @@
         "id": "mantle-public",
         "label": "Mantle Public RPC",
         "url": "https://rpc.mantle.xyz"
-      },
-      {
-        "id": "publicnode-mantle",
-        "label": "PublicNode Mantle RPC",
-        "url": "https://mantle-rpc.publicnode.com"
       }
     ],
     "explorer": "https://mantlescan.xyz/token/0x8ad3c73f833d3f9a523ab01476625f269aeb7cf0",
