@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2027-01-01T12:32:29.554Z",
+  "generatedAt": "2027-01-01T20:22:05.797Z",
   "asset": {
     "id": "skhyx-mantle",
     "name": "SK hynix xStock",
@@ -14,8 +14,8 @@
     "contractCreatedAt": "2026-07-03T13:55:42.000Z",
     "firstTransferBlock": 97725394,
     "lastTransferBlock": 102918680,
-    "lastIndexedBlock": 105338211,
-    "lastIndexedAt": "2027-01-01T12:32:14.000Z"
+    "lastIndexedBlock": 105352300,
+    "lastIndexedAt": "2027-01-01T20:21:52.000Z"
   },
   "stats": {
     "transferCount": 14,
@@ -34,7 +34,7 @@
     "lastTransferBlock": 102918680
   },
   "market": {
-    "capturedAt": "2027-01-01T12:32:29.653Z",
+    "capturedAt": "2027-01-01T20:22:05.899Z",
     "pairs": []
   },
   "sources": {
