@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-31T23:25:07.985Z",
+  "generatedAt": "2027-01-01T03:58:05.518Z",
   "asset": {
     "id": "aaplx-mantle",
     "name": "Apple xStock",
@@ -13,12 +13,12 @@
     "contractCreatedBlock": 88102033,
     "contractCreatedAt": "2025-11-28T12:52:58.000Z",
     "firstTransferBlock": 88224031,
-    "lastTransferBlock": 105277189,
-    "lastIndexedBlock": 105314593,
-    "lastIndexedAt": "2026-12-31T23:24:58.000Z"
+    "lastTransferBlock": 105318854,
+    "lastIndexedBlock": 105322783,
+    "lastIndexedAt": "2027-01-01T03:57:58.000Z"
   },
   "stats": {
-    "transferCount": 3709,
+    "transferCount": 3710,
     "walletAddresses": [
       "0x5f7a4c11bde4f218f0025ef444c369d838ffa2ad",
       "0x4b8881f6eebd2b59661c66c08f47ab6d1cb110f8",
@@ -97,15 +97,16 @@
       "0x6be520d1f3f97229c907599d3934cc428663b54a",
       "0x3d772b80f6f5d2d58afb2884deef5784bc722251",
       "0xd96a2a74e6d8330cb62d85d69aef1f10c90db604",
-      "0x8357be6e47f2ecbad1dddcc7eaa8774763ba5ed9"
+      "0x8357be6e47f2ecbad1dddcc7eaa8774763ba5ed9",
+      "0x86eb4c3f99cb2c2565424750f597e158a072534a"
     ],
     "mints": 2,
     "burns": 0,
     "firstTransferBlock": 88224031,
-    "lastTransferBlock": 105277189
+    "lastTransferBlock": 105318854
   },
   "market": {
-    "capturedAt": "2026-12-31T23:25:08.131Z",
+    "capturedAt": "2027-01-01T03:58:05.641Z",
     "pairs": []
   },
   "sources": {
