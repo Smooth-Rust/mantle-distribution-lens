@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2027-01-02T07:51:38.128Z",
+  "generatedAt": "2027-01-02T14:53:21.419Z",
   "asset": {
     "id": "jmkex-mantle",
     "name": "Jersey Mike's Subs xStock",
@@ -14,8 +14,8 @@
     "contractCreatedAt": "2026-07-24T15:04:58.000Z",
     "firstTransferBlock": 98565798,
     "lastTransferBlock": 102490137,
-    "lastIndexedBlock": 105372986,
-    "lastIndexedAt": "2027-01-02T07:51:24.000Z"
+    "lastIndexedBlock": 105385631,
+    "lastIndexedAt": "2027-01-02T14:52:54.000Z"
   },
   "stats": {
     "transferCount": 17,
@@ -34,7 +34,7 @@
     "lastTransferBlock": 102490137
   },
   "market": {
-    "capturedAt": "2027-01-02T07:51:38.308Z",
+    "capturedAt": "2027-01-02T14:53:21.539Z",
     "pairs": []
   },
   "sources": {
