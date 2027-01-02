@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2027-01-01T20:21:40.666Z",
+  "generatedAt": "2027-01-02T01:19:31.007Z",
   "asset": {
     "id": "antx-mantle",
     "name": "Anthropic xStock",
@@ -14,8 +14,8 @@
     "contractCreatedAt": "2026-11-02T19:43:14.000Z",
     "firstTransferBlock": 103449500,
     "lastTransferBlock": 105198272,
-    "lastIndexedBlock": 105352285,
-    "lastIndexedAt": "2027-01-01T20:21:22.000Z"
+    "lastIndexedBlock": 105361221,
+    "lastIndexedAt": "2027-01-02T01:19:14.000Z"
   },
   "stats": {
     "transferCount": 5080,
@@ -58,7 +58,7 @@
     "lastTransferBlock": 105198272
   },
   "market": {
-    "capturedAt": "2027-01-01T20:21:40.757Z",
+    "capturedAt": "2027-01-02T01:19:31.105Z",
     "pairs": []
   },
   "sources": {
@@ -68,11 +68,6 @@
         "id": "mantle-public",
         "label": "Mantle Public RPC",
         "url": "https://rpc.mantle.xyz"
-      },
-      {
-        "id": "publicnode-mantle",
-        "label": "PublicNode Mantle RPC",
-        "url": "https://mantle-rpc.publicnode.com"
       }
     ],
     "explorer": "https://mantlescan.xyz/token/0x909369940f22dc1c143ac78753a33f41597138b1",
