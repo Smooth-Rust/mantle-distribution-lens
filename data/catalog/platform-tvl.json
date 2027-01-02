@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "generatedAt": "2027-01-02T14:56:24.711Z",
+  "generatedAt": "2027-01-02T19:47:13.013Z",
   "assets": [
     {
       "assetId": "spyx-mantle",
-      "totalTvlUsd": 105730.1843672551,
+      "totalTvlUsd": 105646.34174658013,
       "platforms": [
         {
           "assetId": "spyx-mantle",
           "symbol": "SPYx",
           "platform": "Fluxion",
-          "tvlUsd": 105730.1843672551,
-          "capturedAt": "2027-01-02T14:54:27.092Z",
+          "tvlUsd": 105646.34174658013,
+          "capturedAt": "2027-01-02T19:45:22.603Z",
           "type": "onchain_pool_balances",
           "pool": "0x373f7a2b95f28f38500eb70652e12038cca3bab8",
           "url": "https://fluxion.network/pool/0x373f7a2b95f28f38500eb70652e12038cca3bab8"
@@ -20,14 +20,14 @@
     },
     {
       "assetId": "hoodx-mantle",
-      "totalTvlUsd": 98247.71849141025,
+      "totalTvlUsd": 97938.89101487992,
       "platforms": [
         {
           "assetId": "hoodx-mantle",
           "symbol": "HOODx",
           "platform": "Fluxion",
-          "tvlUsd": 98247.71849141025,
-          "capturedAt": "2027-01-02T14:54:36.220Z",
+          "tvlUsd": 97938.89101487992,
+          "capturedAt": "2027-01-02T19:45:31.583Z",
           "type": "onchain_pool_balances",
           "pool": "0x4e23bb828e51cbc03c81d76c844228cc75f6a287",
           "url": "https://fluxion.network/pool/0x4e23bb828e51cbc03c81d76c844228cc75f6a287"
@@ -36,14 +36,14 @@
     },
     {
       "assetId": "qqqx-mantle",
-      "totalTvlUsd": 105484.3833805286,
+      "totalTvlUsd": 105354.69542150438,
       "platforms": [
         {
           "assetId": "qqqx-mantle",
           "symbol": "QQQx",
           "platform": "Fluxion",
-          "tvlUsd": 105484.3833805286,
-          "capturedAt": "2027-01-02T14:54:44.896Z",
+          "tvlUsd": 105354.69542150438,
+          "capturedAt": "2027-01-02T19:45:40.884Z",
           "type": "onchain_pool_balances",
           "pool": "0x505258001e834251634029742fc73b5cab4fd67d",
           "url": "https://fluxion.network/pool/0x505258001e834251634029742fc73b5cab4fd67d"
@@ -59,7 +59,7 @@
           "symbol": "GOOGLx",
           "platform": "Fluxion",
           "tvlUsd": 98450.29577709317,
-          "capturedAt": "2027-01-02T14:54:56.719Z",
+          "capturedAt": "2027-01-02T19:45:52.370Z",
           "type": "onchain_pool_balances",
           "pool": "0x66960ed892daf022c5f282c5316c38cb6f0c1333",
           "url": "https://fluxion.network/pool/0x66960ed892daf022c5f282c5316c38cb6f0c1333"
@@ -75,7 +75,7 @@
           "symbol": "AAPLx",
           "platform": "Fluxion",
           "tvlUsd": 116103.59845240216,
-          "capturedAt": "2027-01-02T14:55:10.691Z",
+          "capturedAt": "2027-01-02T19:46:03.004Z",
           "type": "onchain_pool_balances",
           "pool": "0x2cc6a607f3445d826b9e29f507b3a2e3b9dae106",
           "url": "https://fluxion.network/pool/0x2cc6a607f3445d826b9e29f507b3a2e3b9dae106"
@@ -84,14 +84,14 @@
     },
     {
       "assetId": "nvdax-mantle",
-      "totalTvlUsd": 87708.63458054548,
+      "totalTvlUsd": 87887.48375862266,
       "platforms": [
         {
           "assetId": "nvdax-mantle",
           "symbol": "NVDAx",
           "platform": "Fluxion",
-          "tvlUsd": 87708.63458054548,
-          "capturedAt": "2027-01-02T14:55:18.620Z",
+          "tvlUsd": 87887.48375862266,
+          "capturedAt": "2027-01-02T19:46:18.058Z",
           "type": "onchain_pool_balances",
           "pool": "0xa875ac23d106394d1baaae5bc42b951268bc04e2",
           "url": "https://fluxion.network/pool/0xa875ac23d106394d1baaae5bc42b951268bc04e2"
@@ -100,14 +100,14 @@
     },
     {
       "assetId": "tslax-mantle",
-      "totalTvlUsd": 104675.28224866252,
+      "totalTvlUsd": 104716.04806618407,
       "platforms": [
         {
           "assetId": "tslax-mantle",
           "symbol": "TSLAx",
           "platform": "Fluxion",
-          "tvlUsd": 104675.28224866252,
-          "capturedAt": "2027-01-02T14:55:29.713Z",
+          "tvlUsd": 104716.04806618407,
+          "capturedAt": "2027-01-02T19:46:28.754Z",
           "type": "onchain_pool_balances",
           "pool": "0x5e7935d70b5d14b6cf36fbde59944533fab96b3c",
           "url": "https://fluxion.network/pool/0x5e7935d70b5d14b6cf36fbde59944533fab96b3c"
@@ -116,14 +116,14 @@
     },
     {
       "assetId": "metax-mantle",
-      "totalTvlUsd": 111217.02168595087,
+      "totalTvlUsd": 111124.33180693054,
       "platforms": [
         {
           "assetId": "metax-mantle",
           "symbol": "METAx",
           "platform": "Fluxion",
-          "tvlUsd": 111217.02168595087,
-          "capturedAt": "2027-01-02T14:55:43.080Z",
+          "tvlUsd": 111124.33180693054,
+          "capturedAt": "2027-01-02T19:46:35.559Z",
           "type": "onchain_pool_balances",
           "pool": "0x782bd3895a6ac561d0df11b02dd6f9e023f3a497",
           "url": "https://fluxion.network/pool/0x782bd3895a6ac561d0df11b02dd6f9e023f3a497"
@@ -132,14 +132,14 @@
     },
     {
       "assetId": "crclx-mantle",
-      "totalTvlUsd": 66954.5703988107,
+      "totalTvlUsd": 67175.71320919637,
       "platforms": [
         {
           "assetId": "crclx-mantle",
           "symbol": "CRCLx",
           "platform": "Fluxion",
-          "tvlUsd": 66954.5703988107,
-          "capturedAt": "2027-01-02T14:55:51.592Z",
+          "tvlUsd": 67175.71320919637,
+          "capturedAt": "2027-01-02T19:46:45.591Z",
           "type": "onchain_pool_balances",
           "pool": "0x43cf441f5949d52faa105060239543492193c87e",
           "url": "https://fluxion.network/pool/0x43cf441f5949d52faa105060239543492193c87e"
@@ -148,14 +148,14 @@
     },
     {
       "assetId": "mstrx-mantle",
-      "totalTvlUsd": 68694.6189398054,
+      "totalTvlUsd": 69100.737099004,
       "platforms": [
         {
           "assetId": "mstrx-mantle",
           "symbol": "MSTRx",
           "platform": "Fluxion",
-          "tvlUsd": 68694.6189398054,
-          "capturedAt": "2027-01-02T14:56:07.792Z",
+          "tvlUsd": 69100.737099004,
+          "capturedAt": "2027-01-02T19:46:56.755Z",
           "type": "onchain_pool_balances",
           "pool": "0x0e1f84a9e388071e20df101b36c14c817bf81953",
           "url": "https://fluxion.network/pool/0x0e1f84a9e388071e20df101b36c14c817bf81953"
@@ -171,7 +171,7 @@
           "symbol": "SPCXx",
           "platform": "Fluxion",
           "tvlUsd": 18.994420307867898,
-          "capturedAt": "2027-01-02T14:56:20.379Z",
+          "capturedAt": "2027-01-02T19:47:09.068Z",
           "type": "onchain_pool_balances",
           "pool": "0xdcc6578d509baa30463319409ff38642698056a5",
           "url": "https://fluxion.network/pool/0xdcc6578d509baa30463319409ff38642698056a5"
