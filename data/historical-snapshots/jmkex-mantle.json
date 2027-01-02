@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2027-01-02T01:19:41.589Z",
+  "generatedAt": "2027-01-02T07:51:38.128Z",
   "asset": {
     "id": "jmkex-mantle",
     "name": "Jersey Mike's Subs xStock",
@@ -14,8 +14,8 @@
     "contractCreatedAt": "2026-07-24T15:04:58.000Z",
     "firstTransferBlock": 98565798,
     "lastTransferBlock": 102490137,
-    "lastIndexedBlock": 105361229,
-    "lastIndexedAt": "2027-01-02T01:19:30.000Z"
+    "lastIndexedBlock": 105372986,
+    "lastIndexedAt": "2027-01-02T07:51:24.000Z"
   },
   "stats": {
     "transferCount": 17,
@@ -34,7 +34,7 @@
     "lastTransferBlock": 102490137
   },
   "market": {
-    "capturedAt": "2027-01-02T01:19:41.693Z",
+    "capturedAt": "2027-01-02T07:51:38.308Z",
     "pairs": []
   },
   "sources": {
@@ -46,9 +46,9 @@
         "url": "https://mantle.drpc.org"
       },
       {
-        "id": "mantle-public",
-        "label": "Mantle Public RPC",
-        "url": "https://rpc.mantle.xyz"
+        "id": "publicnode-mantle",
+        "label": "PublicNode Mantle RPC",
+        "url": "https://mantle-rpc.publicnode.com"
       }
     ],
     "explorer": "https://mantlescan.xyz/token/0x97fcf4dd5275ab0de96420cbe36e4c947d5d8edf",

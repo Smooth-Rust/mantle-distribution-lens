@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2027-01-02T01:20:00.427Z",
+  "generatedAt": "2027-01-02T07:52:15.500Z",
   "asset": {
     "id": "uspxx-mantle",
     "name": "Franklin U.S. Equity Index xStock",
@@ -14,8 +14,8 @@
     "contractCreatedAt": "2026-05-13T10:58:44.000Z",
     "firstTransferBlock": 95283352,
     "lastTransferBlock": 104016131,
-    "lastIndexedBlock": 105361234,
-    "lastIndexedAt": "2027-01-02T01:19:40.000Z"
+    "lastIndexedBlock": 105373001,
+    "lastIndexedAt": "2027-01-02T07:51:54.000Z"
   },
   "stats": {
     "transferCount": 48,
@@ -43,7 +43,7 @@
     "lastTransferBlock": 104016131
   },
   "market": {
-    "capturedAt": "2027-01-02T01:20:00.573Z",
+    "capturedAt": "2027-01-02T07:52:15.605Z",
     "pairs": []
   },
   "sources": {
@@ -53,6 +53,11 @@
         "id": "drpc-mantle",
         "label": "dRPC Mantle RPC",
         "url": "https://mantle.drpc.org"
+      },
+      {
+        "id": "publicnode-mantle",
+        "label": "PublicNode Mantle RPC",
+        "url": "https://mantle-rpc.publicnode.com"
       },
       {
         "id": "mantle-public",

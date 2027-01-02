@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2027-01-02T01:18:55.811Z",
+  "generatedAt": "2027-01-02T07:50:22.747Z",
   "asset": {
     "id": "qqqx-mantle",
     "name": "Nasdaq xStock",
@@ -14,8 +14,8 @@
     "contractCreatedAt": "2025-11-28T14:01:10.000Z",
     "firstTransferBlock": 88224031,
     "lastTransferBlock": 104600646,
-    "lastIndexedBlock": 105361204,
-    "lastIndexedAt": "2027-01-02T01:18:40.000Z"
+    "lastIndexedBlock": 105372941,
+    "lastIndexedAt": "2027-01-02T07:49:54.000Z"
   },
   "stats": {
     "transferCount": 744,
@@ -79,7 +79,7 @@
     "lastTransferBlock": 104600646
   },
   "market": {
-    "capturedAt": "2027-01-02T01:18:55.912Z",
+    "capturedAt": "2027-01-02T07:50:22.828Z",
     "pairs": []
   },
   "sources": {
@@ -94,6 +94,11 @@
         "id": "mantle-public",
         "label": "Mantle Public RPC",
         "url": "https://rpc.mantle.xyz"
+      },
+      {
+        "id": "publicnode-mantle",
+        "label": "PublicNode Mantle RPC",
+        "url": "https://mantle-rpc.publicnode.com"
       }
     ],
     "explorer": "https://mantlescan.xyz/token/0xa753a7395cae905cd615da0b82a53e0560f250af",
